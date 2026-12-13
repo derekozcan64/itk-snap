@@ -123,3 +123,4 @@ Large stacks load if RAM is sufficient, since the full volume is held in memory.
 ITK-SNAP is developed and distributed by the ITK-SNAP project at the University of Pennsylvania. NIfTI, DICOM, STL, and VTK refer to their respective format owners; Windows is a trademark of Microsoft Corporation.
 
 <!-- m:aec8c3a9c5 -->
+
